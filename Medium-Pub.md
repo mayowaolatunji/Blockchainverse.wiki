@@ -1,4 +1,6 @@
-1. Ethereum naming service__ https://medium.com/block-magnates/what-is-ethereum-naming-ens-f5d732952795
+> > > ![blockchain doodle](https://github.com/mayowaolatunji/Blockchainverse/blob/main/0df0f0cc75b33a3eb4d9c4ad6448a1ca.jpg)
+
+1. Ethereum naming service ENS__ https://medium.com/block-magnates/what-is-ethereum-naming-ens-f5d732952795
 
 2. SuperRare; An Ethereum-based Social for Art collectors and creators.
 -SuperRare gets more intentional by launching its first pop-up physical gallery in New York City.__https://medium.com/block-magnates/superrare-an-ethereum-based-social-for-art-collectors-and-creators-9900c8d2b5e2
