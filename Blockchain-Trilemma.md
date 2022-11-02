@@ -14,4 +14,30 @@ As a rescue alternative to bitcoin, Ethereum came into play with the intent to o
 However, Ethereum suffered the same fate as Bitcoin due to the flux of Applications and transaction demands on the network. The scalability issue was still a concern because it could only deliver at 20tps.
 Ever since, the industry has seen a flux of solutions and protocols trying to prefer the balance of **Decentralization, Scalability & Security**. The blockchain Trilemma ideats that these core balances cannot be easily achieved simultaneously.
 
+The term “scalability trilemma” was coined by Ethereum founder Vitalik Buterin. It is a trade-off that blockchain projects must make when deciding on how to optimize their architecture, by balancing between three of the following properties — decentralization, security, and scalability. Eg. Bitcoin wants to optimize security and decentralization, which is why they end up compromising on scalability
+
 In this document, we will explore the various means by which the blockchain trilemma has been tackled over the years.
+
+## The different approaches to Blockchain Trilemma
+
+
+### layer 1 solutions
+
+***
+
+**Consensus layer improvement**
+
+Over the years, one of the approaches we have seen is the rise of different consensus mechanisms to tackle the problem associated with blockchain trilemma. A popular solution recently upgraded into the Ethereum mainnet, **Proof-of-Stake (POS) mechanism**. In contrast to proof-of-work, the Proof-of stake mechanism validates transacting and creates new blocks through validators who have staked ETH in the contract address. Proof-of-stake was designed to reduce network congestion and environmental concerns associated with PoW protocol.
+
+
+**Sharding or Shard Chain**
+
+Sharding is the process of partitioning a database horizontally to allow the spread of the computational load. The goal of this process is to slit workload in shards in order to make scalability.
+The implication of horizontal partitioning is that the database table is held separately rather than in columns. Each partition forms part of a shard, which may, in turn, be located on a separate database server or physical location. Each shard provides proof to the main blockchain and interacts with others to share addresses, balances, and general states through cross-shard protocols.
+Following the just-updated merge on Ethereum, sharding is the frontline upgraded to be implemented to resolve the problem of latency and scalability on the network. Ethereum plans to roll out 64 new shard chains.
+
+
+### layer 2
+
+Rollups, state channels, Sidechain, Nested blockchain.
+
