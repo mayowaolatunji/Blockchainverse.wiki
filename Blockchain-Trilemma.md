@@ -52,6 +52,10 @@ Rollups perform transaction operations off layer 1(Ethereum) by collecting and p
 there are 2 basic types of rollup; 1. [zero-knowledge rollups](https://coinmarketcap.com/alexandria/glossary/zero-knowledge-rollup) 2. [ optimistic rollups](https://coinmarketcap.com/alexandria/article/optimistic-rollups-for-the-rest-of-us).
 
 **State channels**
+A state channel or state payment is a bi-directional interaction type between a blockchain and [off-chain](https://www.gemini.com/cryptopedia/glossary#off-chain) transactional channels in order to improve overall transaction speed & capacity. The term “state channels” encompasses all types of blockchain state modification that operate within a security paradigm compared with the payment channel.
+With the State channel, users transact with each other directly off-chain to minimize the use of ‘on-chain’ operations
+When a batch of transactions is completed on the state channel, the finality and inherent transactions are recorded on the main chain. 
+
 
 **Sidechain**
 
