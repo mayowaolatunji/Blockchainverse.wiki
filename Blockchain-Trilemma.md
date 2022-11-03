@@ -24,6 +24,7 @@ In this document, we will explore the various means by which the blockchain tril
 ### layer 1 solutions
 
 ***
+Layer-1 solutions alter the rules of the base blockchain directly to increase transaction throughputs and data capacity.
 
 **Consensus layer improvement**
 
@@ -39,5 +40,7 @@ Following the just-updated merge on Ethereum, sharding is the frontline upgraded
 
 ### layer 2
 
-Rollups, state channels, Sidechain, Nested blockchain.
+***
+Layer 2 solutions are secondary frameworks that are built on top of an existing blockchain. like other scaling solutions, the layer 2 framework improves network scalability but does not tamper with the underlying framework for security & decentralization on the layer 1 base. the layer-2 protocol operates as a third-party integration in conjunction with a Layer-1 blockchain.
+A good example is the Lightning Network, a "layer 2" payment protocol on top of [Bitcoin](https://en.wikipedia.org/wiki/Lightning_Network).
 
