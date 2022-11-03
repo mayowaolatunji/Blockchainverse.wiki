@@ -41,15 +41,22 @@ Following the just-updated merge on Ethereum, sharding is the frontline upgraded
 ### layer 2
 
 ***
-Layer 2 solutions are secondary frameworks that are built on top of an existing blockchain. Like other scaling solutions, the layer 2 framework improves network scalability but does not tamper with the underlying framework for security & decentralization on the layer 1 base. The layer-2 protocol operates as a third-party integration in conjunction with a Layer-1 blockchain.
+Layer 2 solutions are secondary frameworks built on top of an existing blockchain. Like other scaling solutions, the layer 2 framework improves network scalability but does not tamper with the underlying framework for security & decentralization on the layer 1 base. The layer-2 protocol operates as a third-party integration in conjunction with a Layer-1 blockchain.
 A good example is the Lightning Network, a "layer 2" payment protocol on top of [Bitcoin](https://en.wikipedia.org/wiki/Lightning_Network).
 
-[zero-knowledge rollups](https://coinmarketcap.com/alexandria/glossary/zero-knowledge-rollup) 
+**layer 2 Rollups**
 
-[ optimistic rollups](https://coinmarketcap.com/alexandria/article/optimistic-rollups-for-the-rest-of-us).
+Rollups perform transaction operations off layer 1(Ethereum) by collecting and presenting the rolled-up data to layer 1 as a single transaction.
+-Rollups execute transactions by using the transaction data on layer 1 (reduces gas fees)
+-Data, proof of transactions & security reside on layer 1.
+there are 2 basic types of rollup; 1. [zero-knowledge rollups](https://coinmarketcap.com/alexandria/glossary/zero-knowledge-rollup) 2. [ optimistic rollups](https://coinmarketcap.com/alexandria/article/optimistic-rollups-for-the-rest-of-us).
 
-State channels
+**State channels**
 
-Sidechain
+**Sidechain**
+
+**Plasma Chain**
+
+**Nested chain**
 
 ### layer 3
