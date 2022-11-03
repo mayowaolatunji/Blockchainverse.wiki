@@ -7,9 +7,6 @@ In the traditional financial system, for example, a centralized authority such a
 A good attestation to this fact is the current control cryptocurrency users have over their coins; they could send any amount of crypto to any part of the world without any central issuer, restriction, or censorship. But over the years, the industry has worked hard to create an equilibrium between scalability, security & Decentralization.
 The advent of Bitcoin provided digital currency enthusiasts with a secure distributed consensus and a means of exchange, but as the currency began to witness more adoption, the problem of scalability surfaced and needed urgent attention. The network could only process about 7TPS when traditional competitors, like Visa, could render 24000TPS.
 
-> ![TSP](https://github.com/mayowaolatunji/Blockchainverse/blob/main/pasted%20image%200.png)
-[Source: crypto. com](https://crypto.com/university/blockchain-scalability)
-
 As a rescue alternative to bitcoin, Ethereum came into play with the intent to offer a protocol for building decentralized applications. It was the first blockchain with a built-in programming language that allows anyone to write smart contracts and Dapps for countless use cases.
 However, Ethereum suffered the same fate as Bitcoin due to the flux of Applications and transaction demands on the network. The scalability issue was still a concern because it could only deliver at 20tps.
 Ever since, the industry has seen a flux of solutions and protocols trying to prefer the balance of **Decentralization, Scalability & Security**. The blockchain Trilemma ideats that these core balances cannot be easily achieved simultaneously.
@@ -56,6 +53,7 @@ A state channel or state payment is a bi-directional interaction type between a 
 With the State channel, users transact with each other directly off-chain to minimize the use of ‘on-chain’ operations
 When a batch of transactions is completed on the state channel, the finality and inherent transactions are recorded on the main chain. 
 
+![Sidechain](https://github.com/mayowaolatunji/Blockchainverse/blob/main/District0x_StateChannels-768x433.jpg)
 
 **Sidechain**
 
