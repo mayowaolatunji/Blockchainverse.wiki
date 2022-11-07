@@ -57,7 +57,13 @@ When a batch of transactions is completed on the state channel, the finality and
 
 **Sidechain**
 
-**Plasma Chain**
+A sidechain is a separate blockchain (secondary) network that is connected to a parent blockchain or mainnet through a two-way bridge or peg.
+The connected sidechain operates with its unique consensus mechanism in order to Decentralization, security & throughput.
+
+The two-way bridge that connects the two blockchains is the mechanism for transferring coins; it allows the transfer of digital assets such as Ether to be transferred to and from the mainnet chain & the sidechain. according to the first Sidechain paper published by Adam Back, the transfer is arbitrary. what actually takes place is the locking and unlocking of an equivalent amount on the mainnet and sidechain, respectively. 
+a good example is [liquid network](https://liquid.net/), a scaling solution for bitcoin network.
+
+
 
 **Nested chain**
 
