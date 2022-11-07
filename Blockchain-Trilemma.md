@@ -63,8 +63,9 @@ The connected sidechain operates with its unique consensus mechanism in order to
 The two-way bridge that connects the two blockchains is the mechanism for transferring coins; it allows the transfer of digital assets such as Ether to be transferred to and from the mainnet chain & the sidechain. according to the first Sidechain paper published by Adam Back, the transfer is arbitrary. what actually takes place is the locking and unlocking of an equivalent amount on the mainnet and sidechain, respectively. 
 a good example is [liquid network](https://liquid.net/), a scaling solution for bitcoin network.
 
-
-
 **Nested chain**
+A nested blockchain is a layer 2 blockchain solution built atop the main blockchain. the main chain assigns parameters for a broader network, while transaction execution is undertaken on an interconnected web of auxiliary chains. The distribution of tasks under this model reduces the processing workload on the mainchain to improve scalability. 
+
+
 
 ### layer 3
