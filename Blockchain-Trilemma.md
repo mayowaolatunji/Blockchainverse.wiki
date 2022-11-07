@@ -11,7 +11,7 @@ As a rescue alternative to bitcoin, Ethereum came into play with the intent to o
 However, Ethereum suffered the same fate as Bitcoin due to the flux of Applications and transaction demands on the network. The scalability issue was still a concern because it could only deliver at 20tps.
 Ever since, the industry has seen a flux of solutions and protocols trying to prefer the balance of **Decentralization, Scalability & Security**. The blockchain Trilemma ideats that these core balances cannot be easily achieved simultaneously.
 
-The term “scalability trilemma” was coined by Ethereum founder Vitalik Buterin. It is a trade-off that blockchain projects must make when deciding on how to optimize their architecture by balancing between three of the following properties — decentralization, security, and scalability. E.g., Bitcoin wants to optimize security and decentralization, which is why they end up compromising on scalability.
+The term “scalability trilemma” was coined by Ethereum founder Vitalik Buterin. It is a trade-off that blockchain projects must make when deciding on how to optimize their architecture by balancing between three of the following properties — decentralization, security, and scalability. E.g., Bitcoin focused on security and decentralization but ended up compromising scalability.
 
 This document will explore the various means by which the blockchain trilemma has been tackled over the years.
 
@@ -60,12 +60,11 @@ When a batch of transactions is completed on the state channel, the finality and
 A sidechain is a separate blockchain (secondary) network that is connected to a parent blockchain or mainnet through a two-way bridge or peg.
 The connected sidechain operates with its unique consensus mechanism in order to Decentralization, security & throughput.
 
-The two-way bridge that connects the two blockchains is the mechanism for transferring coins; it allows the transfer of digital assets such as Ether to be transferred to and from the mainnet chain & the sidechain. according to the first Sidechain paper published by Adam Back, the transfer is arbitrary. what actually takes place is the locking and unlocking of an equivalent amount on the mainnet and sidechain, respectively. 
+The two-way bridge that connects the two blockchains is the mechanism for transferring coins; it allows the transfer of digital assets such as Ether to be transferred to and from the mainnet chain & the sidechain. According to the first Sidechain paper published by Adam Back, the transfer is arbitrary. What actually takes place is the locking and unlocking of an equivalent amount on the mainnet and sidechain, respectively. 
 a good example is [liquid network](https://liquid.net/), a scaling solution for bitcoin network.
 
 **Nested chain**
-A nested blockchain is a layer 2 blockchain solution built atop the main blockchain. the main chain assigns parameters for a broader network, while transaction execution is undertaken on an interconnected web of auxiliary chains. The distribution of tasks under this model reduces the processing workload on the mainchain to improve scalability. 
+A nested blockchain is a layer 2 blockchain solution built atop the main blockchain. The main chain assigns parameters for a broader network, while transaction execution is undertaken on an interconnected web of auxiliary chains. The distribution of tasks under this model reduces the processing workload on the mainchain to improve scalability. 
 
+***
 
-
-### layer 3
