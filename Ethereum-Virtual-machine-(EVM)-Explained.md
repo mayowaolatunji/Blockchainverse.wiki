@@ -9,3 +9,7 @@ Ethereum virtual machine is functionally a software that grants developers the a
 For instance, a smart contract written on Solidity is compiled into bytecodes for the EVM to execute on the Ethereum Network. however, there are other several other networks that utilize the EVM to run smart contracts on their network.
 
 Unlike the first cryptocurrency, Bitcoin, a distributed ledger, Ethereum is a distributed quasi–Turing-complete[ state machine](https://wikipedia.org/wiki/Finite-state_machine) with a large data storage structure. That is, the EVM takes account of several metadata functionalities such as Actions, Balance, Block, Block hash, Code, code hash, Gas limit, etc. It has a stack-based architecture with a word size of 256 bits.
+
+![EVM architecture](https://cypherpunks-core.github.io/ethereumbook/13evm.html)
+
+[Cyberpunks](https://cypherpunks-core.github.io/ethereumbook/13evm.html)
