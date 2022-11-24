@@ -10,6 +10,6 @@ For instance, a smart contract written on Solidity is compiled into bytecodes fo
 
 Unlike the first cryptocurrency, Bitcoin, a distributed ledger, Ethereum is a distributed quasi–Turing-complete[ state machine](https://wikipedia.org/wiki/Finite-state_machine) with a large data storage structure. That is, the EVM takes account of several metadata functionalities such as Actions, Balance, Block, Block hash, Code, code hash, Gas limit, etc. It has a stack-based architecture with a word size of 256 bits.
 
-![EVM architecture](https://cypherpunks-core.github.io/ethereumbook/13evm.html)
+![EVM architecture](https://github.com/mayowaolatunji/Blockchainverse/blob/main/evm-architecture.png)
 
 [Cyberpunks](https://cypherpunks-core.github.io/ethereumbook/13evm.html)
