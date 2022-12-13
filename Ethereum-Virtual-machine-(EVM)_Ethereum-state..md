@@ -1,4 +1,5 @@
-# Ethereum state.
+# Ethereum state
+
 ****Short Description: 
 Smart contract code execution is accomplished because the EVM functions to update the Ethereum state by validating state transitions. This document will disclose what constitutes the Ethereum state.
 ## Introduction
